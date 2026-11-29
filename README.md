@@ -34,7 +34,6 @@ A framework for representing drugs as nodes in a graph and predicting candidate 
 - [Tests](#tests)
 - [Contributing and support](#contributing-and-support)
 - [References and acknowledgements](#references-and-acknowledgements)
-- [License and data terms](#license-and-data-terms)
 
 ## Project overview
 
