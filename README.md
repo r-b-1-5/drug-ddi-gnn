@@ -46,19 +46,7 @@ This repository is a research codebase, not a clinical decision-support system. 
 
 ## How the pipeline works
 
-```mermaid
-flowchart TD
-    A[Drug table<br/>Drug ID and SMILES] --> B[RDKit MACCS fingerprints<br/>167 features per drug]
-    C[Interaction table<br/>Drug1 ID and Drug2 ID] --> D[Canonicalize undirected pairs]
-    B --> E[Drug nodes and node features]
-    D --> F[Train / validation / test edge split]
-    E --> G[Training message-passing graph]
-    F --> G
-    G --> H[GNN encoder]
-    H --> I[Drug node embeddings]
-    I --> J[Edge decoder]
-    J --> K[Interaction scores and evaluation metrics]
-```
+![Project Flowchart](./assets/flowchart.svg)
 
 For the binary DDI task:
 
