@@ -4,7 +4,7 @@
 [![PyTorch](https://img.shields.io/badge/PyTorch-2.4.1-EE4C2C?logo=pytorch&logoColor=white)](https://pytorch.org/)
 [![DGL](https://img.shields.io/badge/DGL-2.4.0-0B6E99)](https://www.dgl.ai/)
 
-A framework for representing drugs as nodes in a graph and predicting candidate drug–drug interactions (DDIs) with graph neural networks (GNNs). It packages the core workflow from the original notebook-based project into reusable Python modules, command-line tools, and a Kaggle quick-start workflow.
+A framework for representing drugs as nodes in a graph and predicting candidate drug–drug interactions (DDIs) with graph neural networks (GNNs). 
 
 > **Research use only.** Model scores are computational predictions, not clinically validated evidence. This software is not medical advice and must not be used to make treatment, prescribing, or patient-safety decisions.
 
@@ -421,8 +421,6 @@ Bug reports, documentation improvements, and reproducible research contributions
 
 ## References and acknowledgements
 
-- **Original DDI project:** [Predicting Drug Interactions using Graph Neural Networks (DGL)](https://github.com/r-b-1-5/Predicting-Drug-Interactions-using-Graph-Neural-Networks-DGL-)
-- **Project organization reference:** [CarDS-Yale/PanEcho](https://github.com/CarDS-Yale/PanEcho)
 - **GCN:** [DGL GraphConv](https://github.com/dmlc/dgl/blob/master/python/dgl/nn/pytorch/conv/graphconv.py)
 - **GAT:** [DGL examples](https://github.com/dmlc/dgl/tree/master/examples) and [DGL GATConv documentation](https://www.dgl.ai/dgl_docs/en/2.4.x/generated/dgl.nn.pytorch.conv.GATConv.html)
 - **GraphSAGE:** [williamleif/GraphSAGE](https://github.com/williamleif/GraphSAGE)
